@@ -1,0 +1,10 @@
+@import "tailwindcss";
+body{
+  background-color: rgb(196, 192, 217);
+}
+
+a{
+  color:white;
+  text-decoration: underline;
+  font:bold;
+}
